@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Zhou 开源单文件小工具集 · 2027 跨年烟花 / 年会抽奖 / 年度海报 / Excel公式速查</title>
+<meta name="description" content="免费开源、免安装、无广告、纯浏览器本地运行的实用单文件网页工具集合：2027 跨年专属名字烟花、2026年度关键词海报生成器、2027年会大屏离线抽奖、Excel/WPS 交互公式速查台。" />
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    min-height: 100vh;
+    background: radial-gradient(circle at 18% 8%, #1a2346 0%, #090e21 55%, #050712 100%);
+    color: #f8fafc;
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", -apple-system, sans-serif;
+    padding: 40px 20px 64px;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 920px; margin: 0 auto; }
+  .tag {
+    display: inline-block; padding: 5px 14px; border-radius: 999px;
+    background: rgba(253, 230, 138, 0.14); border: 1px solid rgba(253, 230, 138, 0.35);
+    color: #fde68a; font-size: 12px; font-weight: 800; letter-spacing: 1.5px;
+  }
+  h1 { margin-top: 16px; font-size: clamp(28px, 5vw, 42px); font-weight: 900; line-height: 1.2; }
+  .lead { margin-top: 10px; font-size: 15px; color: #cbd5e1; line-height: 1.7; max-width: 700px; }
+  .grid { margin-top: 28px; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+  .card {
+    background: rgba(15, 23, 42, 0.80);
+    border: 1px solid rgba(253, 230, 138, 0.24);
+    border-radius: 18px; padding: 22px 20px;
+    display: flex; flex-direction: column;
+    box-shadow: 0 18px 44px rgba(0,0,0,.32);
+  }
+  .card h2 { font-size: 19px; font-weight: 900; color: #fde68a; }
+  .card p { margin-top: 9px; font-size: 14px; color: #cbd5e1; line-height: 1.68; flex: 1; }
+  .actions { margin-top: 16px; display: flex; gap: 10px; }
+  .btn {
+    padding: 9px 14px; border-radius: 11px; font-size: 13px; font-weight: 800;
+    text-decoration: none; display: inline-flex; align-items: center; justify-content: center;
+  }
+  .btn-main { background: linear-gradient(135deg, #fef08a 0%, #f59e0b 100%); color: #241302; flex: 1; }
+  .btn-sub { background: rgba(255,255,255,0.08); color: #e2e8f0; border: 1px solid rgba(255,255,255,0.16); }
+  .tip-panel {
+    margin-top: 28px; padding: 24px 22px; border-radius: 20px;
+    background: rgba(15, 23, 42, 0.84);
+    border: 1px solid rgba(253, 230, 138, 0.30);
+    display: flex; align-items: center; gap: 24px; flex-wrap: wrap;
+  }
+  .qr-box { width: 188px; height: 188px; padding: 8px; border-radius: 16px; background: #fff; flex-shrink: 0; }
+  .qr-box img { width: 100%; height: 100%; object-fit: contain; display: block; border-radius: 8px; user-select: auto; -webkit-touch-callout: default; }
+  .tip-copy { flex: 1; min-width: 240px; }
+  .tip-copy h3 { font-size: 19px; font-weight: 900; color: #fde68a; }
+  .tip-copy p { margin-top: 8px; font-size: 14px; color: #cbd5e1; line-height: 1.7; }
+  footer { margin-top: 32px; text-align: center; font-size: 12px; color: #94a3b8; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="tag">MIT OPEN SOURCE · ZERO-BACKEND SINGLE-FILE TOOLS</div>
+  <h1>Zhou 的免费单文件网页工具箱</h1>
+  <p class="lead">所有工具均为纯前端单文件 HTML，免安装、无需注册、零隐私数据上传、无弹窗广告。打开网页即用，支持一键保存到本地断网运行。</p>
+
+  <div class="grid">
+    <section class="card">
+      <h2>🎆 2027 跨年专属名字烟花</h2>
+      <p>输入 TA 的名字在夜空粒子炸开，内置 2027 实时倒计时、Web Audio 合成烟花/八音盒音效、逃跑表白按钮与一键生成分享海报。</p>
+      <div class="actions">
+        <a class="btn btn-main" href="/2027-new-year-fireworks/">免费制作 →</a>
+        <a class="btn btn-sub" href="https://github.com/dandelion-promise520/2027-new-year-fireworks" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>📰 2026 年度关键词海报生成器</h2>
+      <p>4 套杂志级模板（报纸头版号外 / 电影片尾 / 日历撕页 / 2027 登机牌），可选本地插图，一键生成 3:4 与 9:16 高清 PNG 发朋友圈。</p>
+      <div class="actions">
+        <a class="btn btn-main" href="/2026-annual-wrap-card/">立即生成 →</a>
+        <a class="btn btn-sub" href="https://github.com/dandelion-promise520/2026-annual-wrap-card" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>🎉 2027 年会大屏离线抽奖</h2>
+      <p>Excel/WPS 名单直接粘贴去重、加密级真随机公示、现场弃奖补抽、3 套高端舞台主题、CSV 导出与定制离线单文件导出。</p>
+      <div class="actions">
+        <a class="btn btn-main" href="/2027-annual-lottery-web/">打开大屏 →</a>
+        <a class="btn btn-sub" href="https://github.com/dandelion-promise520/2027-annual-lottery-web" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>📊 Excel / WPS 交互公式速查台</h2>
+      <p>28 条职场高频经典兼容公式秒搜 + 填空式公式生成器，输入列号一键复制 VLOOKUP、SUMIFS、身份证解析、到期提醒公式。</p>
+      <div class="actions">
+        <a class="btn btn-main" href="/excel-formula-cheatsheet/">打开速查台 →</a>
+        <a class="btn btn-sub" href="https://github.com/dandelion-promise520/excel-formula-cheatsheet" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+  </div>
+
+  <section class="tip-panel">
+    <div class="qr-box">
+      <img src="./reward-qr.jpg" alt="微信赞赏码" />
+    </div>
+    <div class="tip-copy">
+      <h3>☕ 觉得好用？请作者喝杯 2027 热奶茶</h3>
+      <p>所有单文件工具均以 MIT 协议开源免费使用。如果这些工具帮你制造了跨年浪漫、搞定了公司年会或省下了加班时间，欢迎微信长按/扫码随心赞赏支持！</p>
+    </div>
+  </section>
+
+  <footer>MIT License · Open Source by @dandelion-promise520</footer>
+</div>
+</body>
+</html>
